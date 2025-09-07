@@ -1,0 +1,26 @@
+# FastAPI framework and ASGI server
+fastapi
+uvicorn[standard]
+
+# Data validation
+pydantic
+
+# HTTP requests
+requests
+
+# Vector database
+chromadb
+
+# Deep learning libraries
+torch
+transformers
+sentence-transformers
+
+# Ollama client
+ollama
+
+# Environment variable management
+python-dotenv
+
+# Optional: For improved traceback formatting in logs
+rich

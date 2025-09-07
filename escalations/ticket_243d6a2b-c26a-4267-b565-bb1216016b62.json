@@ -1,0 +1,37 @@
+{
+  "conv_id": "1756663087.452694",
+  "user_id": null,
+  "last_user_msg": "how to setup fastapi",
+  "bot_answer": "Information not available in the knowledge base.",
+  "signals": {
+    "sentiment_label": "NEGATIVE",
+    "sentiment_score": 0.9924248456954956,
+    "topk_similarities": [
+      0.17360228300094604,
+      0.17360228300094604,
+      0.17360228300094604,
+      0.17360228300094604,
+      0.17360228300094604
+    ],
+    "coverage_ratio": 1.0,
+    "explicit_agent_intent": false,
+    "llm_latency_ms": 0,
+    "llm_empty_or_generic": true,
+    "user_retries_in_session": 4
+  },
+  "decision": {
+    "should_escalate": true,
+    "reasons": [
+      "strong_negative_sentiment",
+      "low_or_flat_retrieval",
+      "generic_or_empty_answer",
+      "multiple_retries"
+    ],
+    "severity": "HIGH",
+    "suggested_channel": "ticket"
+  },
+  "agent_summary": "User: how to setup fastapi\\nAnswer: Information not available in the knowledge base.\\nSignals: {'sentiment_label': 'NEGATIVE', 'sentiment_score': 0.9924248456954956, 'topk_similarities': [0.17360228300094604, 0.17360228300094604, 0.17360228300094604, 0.17360228300094604, 0.17360228300094604], 'coverage_ratio': 1.0, 'explicit_agent_intent': False, 'llm_latency_ms': 0, 'llm_empty_or_generic': True, 'user_retries_in_session': 4}",
+  "attachments": [],
+  "created_at": "2025-08-31T17:35:58Z",
+  "event_id": "243d6a2b-c26a-4267-b565-bb1216016b62"
+}

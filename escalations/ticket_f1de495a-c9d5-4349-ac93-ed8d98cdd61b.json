@@ -1,0 +1,37 @@
+{
+  "conv_id": "1756293462.030302",
+  "user_id": null,
+  "last_user_msg": "can i connect to agent",
+  "bot_answer": "Information not available in the knowledge base.",
+  "signals": {
+    "sentiment_label": "POSITIVE",
+    "sentiment_score": 0.9812518358230591,
+    "topk_similarities": [
+      0.18136719440165494,
+      0.18136719440165494,
+      0.18136719440165494,
+      0.18136719440165494,
+      0.18136719440165494
+    ],
+    "coverage_ratio": 1.0,
+    "explicit_agent_intent": true,
+    "llm_latency_ms": 0,
+    "llm_empty_or_generic": true,
+    "user_retries_in_session": 4
+  },
+  "decision": {
+    "should_escalate": true,
+    "reasons": [
+      "user_requested_human",
+      "low_or_flat_retrieval",
+      "generic_or_empty_answer",
+      "multiple_retries"
+    ],
+    "severity": "HIGH",
+    "suggested_channel": "ticket"
+  },
+  "agent_summary": "User: can i connect to agent\\nAnswer: Information not available in the knowledge base.\\nSignals: {'sentiment_label': 'POSITIVE', 'sentiment_score': 0.9812518358230591, 'topk_similarities': [0.18136719440165494, 0.18136719440165494, 0.18136719440165494, 0.18136719440165494, 0.18136719440165494], 'coverage_ratio': 1.0, 'explicit_agent_intent': True, 'llm_latency_ms': 0, 'llm_empty_or_generic': True, 'user_retries_in_session': 4}",
+  "attachments": [],
+  "created_at": "2025-08-27T11:13:37Z",
+  "event_id": "f1de495a-c9d5-4349-ac93-ed8d98cdd61b"
+}
